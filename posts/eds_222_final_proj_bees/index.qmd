@@ -6,7 +6,7 @@ author:
     url: https://silkiemoth.github.io/
     affiliation: MEDS
     affiliation_URL: https://bren.ucsb.edu/masters-programs/master-environmental-data-science
-date: last-modified
+date: DEC 19, 2024
 categories: [Bees, Pesticides, R, Geospatial, Statistics]
 toc: true
 bibliography: references.bib
