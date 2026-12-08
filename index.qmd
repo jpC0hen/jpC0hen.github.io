@@ -12,7 +12,7 @@ about:
       href: https://www.linkedin.com/in/joshua-p-cohen/
       target: _blank
     - text: GitHub
-      href: https://github.com/silkieMoth
+      href: https://github.com/jpc0hen
       target: _blank
     - text: Email
       href: mailto:jpcohen@bren.ucsb.edu
