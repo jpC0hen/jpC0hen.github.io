@@ -18,6 +18,8 @@ website:
         text: Portfolio
       - href: website_resume.pdf
         text: Resume
+      - href: master_cv.pdf
+        text: CV
       - href: posts.qmd
         text: Posts
   page-footer:
